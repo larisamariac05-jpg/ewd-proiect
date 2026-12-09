@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Buget personal</title>
+  <desc id="desc">Un carnețel cu venituri și cheltuieli, o monedă și un grafic simplu.</desc>
+  <rect width="800" height="450" fill="#f2f6f2"/>
+  <rect x="95" y="60" width="360" height="320" rx="24" fill="#ffffff" stroke="#294c3a" stroke-width="8"/>
+  <path d="M145 135h250M145 195h250M145 255h250M145 315h160" stroke="#9db7a5" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="590" cy="150" r="92" fill="#f4c95d" stroke="#294c3a" stroke-width="8"/>
+  <text x="590" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#294c3a">lei</text>
+  <rect x="510" y="300" width="55" height="80" rx="8" fill="#72a88b"/>
+  <rect x="590" y="260" width="55" height="120" rx="8" fill="#4c8668"/>
+  <rect x="670" y="215" width="55" height="165" rx="8" fill="#294c3a"/>
+</svg>
